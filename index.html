@@ -4,17 +4,32 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <table>
+    <!--<table>  Método inicial 
         <tr>
             <th>Modelo</th>
             <th>Preço</th>
         </tr>
         <tr>
             <td>Runner Pro</td>
-            <td>R$ 399,99</td>
+            <td>R$ 399,99</td>  
         </tr>
+    </table> -->
+    <table class="tabela">  <!-- Método recomendado -->
+        <caption>Tabela de preços</caption>
+        <thead>
+            <tr class="tabela-tr"><th scope="col" class="tabela-th">Modelo</th>
+            <th scope="col" class="tabela-th">Preço</th>    
+        </thead>
+        <tbody>
+            <tr class="tabela-tr"><td class="tabela-td">Runner Pro</td><td class="tabela-td">R$ 399,99</td></tr>
+            <tr class="tabela-tr"><td class= "promocao">Street Low</td><td class="promocao">R$ 199,90</td></tr>
+            <tr class="tabela-tr"><td class="tabela-td">Trail Max</td><td class="tabela-td">R$ 459,90</td></tr>
+         <!--<td colspan="3">Musculação</td>
+            <td rowspan="2">Funcional</td> -->
+        </tbody>
     </table>
 </body>
 </html>

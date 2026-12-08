@@ -1,0 +1,38 @@
+th {
+    background-color: orange;
+    text-align: center;
+    color: black;
+}
+
+td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+    color: black;
+}
+
+.tabela {
+    width: 40%;
+    border-collapse: collapse;
+}
+
+.tabela th {
+    background-color: navy;
+    color: white;
+
+}
+
+.tabela th, .tabela td {
+    border: 1px solid lightgray;
+    padding: 10px;
+    text-align: center;
+}
+
+.tabela tr:nth-child(even) {
+    background-color: whitesmoke;
+}
+
+.promocao {
+    color:orangered;
+    font-weight: bold;
+}
